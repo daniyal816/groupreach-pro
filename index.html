@@ -49,6 +49,29 @@ footer{background:var(--bg2);border-top:1px solid var(--border2);padding:2.7rem 
 .copy{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;border-top:1px solid var(--border2);margin-top:2.2rem;padding-top:1.4rem;color:var(--muted2);font-size:.9rem}
 @media(max-width:1020px){.hero-grid{grid-template-columns:1fr}.features{grid-template-columns:repeat(2,1fr)}.stats{grid-template-columns:repeat(2,1fr)}.nav-links{display:none;position:absolute;top:100%;left:4%;right:4%;flex-direction:column;gap:0;background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:.7rem;box-shadow:var(--shadow)}.nav-links.open{display:flex}.nav-links a{padding:.75rem .9rem}.menu-btn{display:block}.nav-actions .btn-ghost{display:none}.plan.popular{transform:none}}
 @media(max-width:640px){.features,.steps,.plans,.stats{grid-template-columns:1fr}.hero{padding:3.6rem 0 3.2rem}section{padding:3.8rem 0}.nav-actions{gap:.45rem}.nav-actions .btn-primary{padding:.55rem .85rem;font-size:.85rem}.logo-text span{display:none}.hero-cta .btn,.cta-actions .btn{flex:1}.logo-text strong{font-size:.95rem;white-space:nowrap}}
+
+html,body{overflow-x:clip;max-width:100%}
+img{max-width:100%}
+.nav{min-width:0}.logo{min-width:0}.nav-actions{flex-shrink:0}
+@media(max-width:640px){
+ .wrap{width:94%}
+ .nav{gap:.5rem;padding:.75rem 0}
+ .logo{gap:.5rem}.logo-mark{width:38px;height:38px;border-radius:11px;font-size:.9rem;flex-shrink:0}
+ .logo-text strong{font-size:.92rem}
+ .nav-actions{gap:.4rem}
+ .theme-btn,.menu-btn{width:38px;height:38px;font-size:1rem;flex-shrink:0}
+ .nav-actions .btn-primary{padding:.52rem .78rem;font-size:.84rem}
+ .shot-wrap::before{inset:8% 0 -4% 8%}
+ .trial-badge{max-width:100%;white-space:normal;text-align:center;font-size:.9rem;padding:.58rem .95rem}
+ .badge{max-width:calc(100% - 1.5rem);white-space:normal;text-align:center}
+}
+@media(max-width:380px){
+ .logo-mark{width:34px;height:34px;border-radius:10px;font-size:.82rem}
+ .logo-text strong{font-size:.82rem}
+ .theme-btn,.menu-btn{width:34px;height:34px;font-size:.95rem}
+ .nav-actions .btn-primary{padding:.46rem .62rem;font-size:.78rem}
+ .nav{gap:.4rem}.logo{gap:.42rem}.nav-actions{gap:.32rem}
+}
 </style>
 </head>
 <body>
